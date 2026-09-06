@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Itshoo Tab</title>
+  <link rel="icon" type="image/png" href="docs/assets/icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Premium Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+</head>
+<body>
+
+  <canvas id="neural-canvas"></canvas>
+
+  <div class="dashboard">
+    <div class="main-grid">
+      
+      <!-- Left Scalloped Live Clock Deck -->
+      <div class="left-col">
+        <div class="analog-clock-container">
+          
+          <!-- Programmatically generated Smooth Wavy Background (No Animation) -->
+          <div class="scallop-bg" id="scallop-bg"></div>
+          
+          <!-- Digital Clock Sync -->
+          <div class="digital-clock" id="digital-clock">--:--</div>
+
+          <!-- Clock Hands & Perimeter Dot -->
+          <div class="clock-face">
+            <div class="clock-hand hour-hand" id="hour-hand"></div>
+            <div class="clock-hand minute-hand" id="minute-hand"></div>
+            <div class="second-dot-container" id="second-dot-container">
+              <div class="second-dot"></div>
+            </div>
+          </div>
+
+        </div>
+        
+        <div class="left-text">
+          <div class="greeting-text">Welcome back, Hesham.</div>
+          
+          <!-- Single-Focus Input -->
+          <input type="text" id="daily-focus" class="daily-focus-input" placeholder="Primary focus or active ticket..." autocomplete="off" spellcheck="false">
+
+          <div class="date-wrapper">
+			<div class="status-indicator" id="server-status"></div>
+			<div class="date-text" id="live-date">---, --- --</div>
+		</div>
+        </div>
+      </div>
+
+      <!-- Right Dashboard Deck -->
+      <div class="right-col">
+        
+        <div class="github-card">
+          <div id="github-graph" class="github-graph"></div>
+        </div>
+
+        <!-- Integrated Search Section -->
+        <div class="search-section">
+          <form class="search-box" id="search-form">
+            <div class="search-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </div>
+            <input type="text" class="search-input" id="search-input" placeholder="Search with Google..." autofocus autocomplete="off">
+            <button type="submit" class="search-btn">
+              <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </form>
+
+          <div class="integrated-buttons">
+            <a href="https://www.linkedin.com" class="social-btn" title="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+            <a href="https://github.com/theitshoo" class="social-btn" title="GitHub">
+              <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="https://mail.google.com" class="social-btn" title="Gmail">
+              <svg viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

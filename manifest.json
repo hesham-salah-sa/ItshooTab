@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Itshoo Tab",
+  "version": "1.0",
+  "description": "Itshoo Custom Tab",
+  "icons": {
+    "16": "docs/assets/icon.png",
+    "32": "docs/assets/icon.png",
+    "48": "docs/assets/icon.png",
+    "128": "docs/assets/icon.png"
+  },
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["docs/assets/icon.png"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

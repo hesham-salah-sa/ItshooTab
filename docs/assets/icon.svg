@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <linearGradient id="premiumGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff5e62" />
+      <stop offset="100%" stop-color="#e11d48" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer Translucent Glow Ring -->
+  <circle cx="12" cy="12" r="11" fill="rgba(255, 94, 98, 0.1)" stroke="url(#premiumGrad)" stroke-width="1.5"/>
+  
+  <!-- Sharp Gradient Bolt -->
+  <path d="M13 3L4 14h8l-1 8 10-12h-8l1-7z" fill="url(#premiumGrad)"/>
+</svg>

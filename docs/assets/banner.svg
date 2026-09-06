@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="200" rx="12" fill="url(#g)"/>
+
+  <text x="40" y="80" font-family="Segoe UI, Roboto, Arial" font-size="36" fill="#f8fafc" font-weight="700">
+    Itshoo Tab
+  </text>
+
+  <text x="40" y="120" font-family="Segoe UI, Roboto, Arial" font-size="18" fill="#94a3b8">
+    Custom new tab extension.
+  </text>
+
+  <g transform="translate(820,70)" opacity="0.95">
+    <text x="30" y="30" text-anchor="middle" font-family="Segoe UI, Roboto, Arial" font-size="36" fill="#fff" font-weight="700">
+      Hesham Salah
+    </text>
+  </g>
+</svg>
