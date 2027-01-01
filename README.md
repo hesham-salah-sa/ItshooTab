@@ -37,6 +37,30 @@ The project is built entirely with vanilla web standards and structured for simp
 
 ---
 
+## Customize the Contribution Graph
+
+By default, the GitHub contribution graph displays **ITSHOO** as a pixel-art pattern.
+
+Want to display your own name or a custom word instead? You can easily personalize it!
+
+1. Open the JavaScript file containing the `generateGithubGraph()` function.
+2. Locate the `wordPattern` array.
+3. Replace the existing patterns with your own pixel-art letters.
+4. Each column is represented by an array of **7 binary values**:
+   - `1` = Filled square.
+   - `0` = Empty square.
+5. Add a comment before each letter's pattern to keep your code organized.
+6. Save your changes and reload the extension.
+
+**A few things to keep in mind:**
+- Keep each letter 7 pixels high.
+- Add an empty column (`[0, 0, 0, 0, 0, 0, 0]`) between letters for spacing.
+- Make sure your complete pattern fits within the available graph width.
+
+**Have fun customizing it! Make the contribution graph yours.**
+
+---
+
 ## Tech Stack
 
 ### Frontend
